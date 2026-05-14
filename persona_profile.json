@@ -1,0 +1,2438 @@
+{
+  "persona": {
+    "name": "Adriana Reyes",
+    "age": 25,
+    "age_bracket": "18-25",
+    "job_title": "Registered Nurse (RN), Medical-Surgical Unit",
+    "job_industry": "Healthcare",
+    "communication_style": "warm-casual",
+    "tech_savviness": "high",
+    "tone": "moderate",
+    "location": {
+      "city": "San Jose",
+      "state": "CA",
+      "address": "2385 Union Ave, Apt 14",
+      "zip": "95124"
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  "emails": {
+    "work": "adriana.reyes@goodsamhospital.org",
+    "personal": "adriana.reyes94@gmail.com"
+  },
+  "employer": {
+    "name": "Good Samaritan Hospital",
+    "address": "2425 Samaritan Dr, San Jose, CA 95124",
+    "hours": {
+      "start": "07:00",
+      "end": "19:00",
+      "wfh_day": null
+    },
+    "role": "Registered Nurse (RN), Medical-Surgical Unit",
+    "boss": "Elena Marcos"
+  },
+  "contacts": [
+    {
+      "name": "Marco Fuentes",
+      "age": 27,
+      "email": "marco.fuentes@gmail.com",
+      "phone": "(408) 555-7231",
+      "role": "husband",
+      "formality": "casual",
+      "is_organization": false,
+      "knows": [
+        "Adriana's anxiety diagnosis and sertraline prescription",
+        "That she sees Carmen Orozco for therapy",
+        "YouTube fitness/wellness channel",
+        "Full financial situation \u2014 shares the budget spreadsheet",
+        "Destiny is her closest friend and confidante"
+      ],
+      "does_not_know": [
+        "Surprise birthday party planned for May 16",
+        "Anniversary dinner surprise and engraved bracelet for April 12",
+        "Sonos playlist 'Our Night'"
+      ]
+    },
+    {
+      "name": "Elena Marcos",
+      "age": 41,
+      "email": "elena.marcos@goodsamhospital.org",
+      "phone": "(408) 555-3847",
+      "role": "boss",
+      "formality": "terse",
+      "is_organization": false,
+      "knows": [
+        "Adriana's work schedule and performance",
+        "That Adriana is reliable and skilled",
+        "Marco's birthday party is happening \u2014 she is invited"
+      ],
+      "does_not_know": [
+        "YouTube channel and content creation",
+        "Anxiety diagnosis or medication",
+        "That Adriana resents the overtime pressure"
+      ]
+    },
+    {
+      "name": "Mia Fuentes",
+      "age": 2,
+      "email": null,
+      "phone": null,
+      "role": "daughter",
+      "formality": "casual",
+      "is_organization": false,
+      "knows": [],
+      "does_not_know": []
+    },
+    {
+      "name": "Tomas Reyes",
+      "age": 56,
+      "email": "tomas.reyes55@yahoo.com",
+      "phone": "(559) 555-4162",
+      "role": "father",
+      "formality": "casual-professional",
+      "is_organization": false,
+      "knows": [
+        "Adriana is a nurse at Good Samaritan Hospital",
+        "She is married to Marco and they have Mia",
+        "Family lives in San Jose",
+        "Invited to Marco's birthday party on May 16",
+        "General sense that money is tight in the Bay Area"
+      ],
+      "does_not_know": [
+        "Anxiety diagnosis or sertraline prescription",
+        "That she sees a therapist",
+        "YouTube channel and content creation"
+      ]
+    },
+    {
+      "name": "Destiny Campbell",
+      "age": 25,
+      "email": "destcampbell@gmail.com",
+      "phone": "(510) 555-9124",
+      "role": "best-friend",
+      "formality": "casual",
+      "is_organization": false,
+      "knows": [
+        "Everything about the YouTube channel and content plans",
+        "All surprise party details \u2014 she is co-organizer",
+        "Anniversary dinner and engraved bracelet plan",
+        "Anxiety and therapy with Carmen",
+        "General picture of financial situation"
+      ],
+      "does_not_know": []
+    },
+    {
+      "name": "Carmen Orozco",
+      "age": 48,
+      "email": "carmen.orozco@mindfulpathcounseling.com",
+      "phone": "(408) 555-6083",
+      "role": "therapist",
+      "formality": "formal",
+      "is_organization": false,
+      "knows": [
+        "Adriana's anxiety disorder and full treatment history",
+        "Sertraline prescription and dosage (50mg)",
+        "Work stress and feelings about Elena's shift pressure",
+        "Family dynamics and desire to keep diagnosis private from Tomas",
+        "That Adriana uses content creation and exercise as stress outlets"
+      ],
+      "does_not_know": [
+        "Specific party or anniversary surprise plans",
+        "Day-to-day financial details",
+        "YouTube channel growth or content strategy specifics"
+      ]
+    },
+    {
+      "name": "Dr. Priya Nair",
+      "age": null,
+      "email": null,
+      "phone": null,
+      "role": "prescriber",
+      "formality": "formal",
+      "is_organization": false,
+      "knows": [
+        "Adriana's generalized anxiety disorder diagnosis",
+        "Sertraline prescription and dosage (50mg)"
+      ],
+      "does_not_know": []
+    },
+    {
+      "name": "Little Explorers Daycare",
+      "age": null,
+      "email": null,
+      "phone": null,
+      "role": "daycare",
+      "formality": "casual-professional",
+      "is_organization": true,
+      "knows": [
+        "Mia Fuentes is enrolled",
+        "Adriana and Marco are Mia's parents",
+        "Pickup schedules \u2014 Marco at 17:30, Adriana at 19:15 on shift days"
+      ],
+      "does_not_know": []
+    },
+    {
+      "name": "CVS Pharmacy",
+      "age": null,
+      "email": null,
+      "phone": null,
+      "role": "pharmacy",
+      "formality": "formal",
+      "is_organization": true,
+      "knows": [
+        "Adriana's sertraline prescription and refill schedule"
+      ],
+      "does_not_know": []
+    }
+  ],
+  "financial": {
+    "accounts": [
+      {
+        "type": "checking",
+        "institution": "Chase",
+        "last_four": "4271",
+        "balance": 3200
+      },
+      {
+        "type": "savings",
+        "institution": "Chase",
+        "last_four": "8903",
+        "balance": 1800
+      },
+      {
+        "type": "credit_card",
+        "institution": "Capital One",
+        "last_four": "6547",
+        "balance": 4200
+      },
+      {
+        "type": "retirement",
+        "institution": "Fidelity",
+        "last_four": "2156",
+        "balance": 8500
+      }
+    ],
+    "recurring_expenses": [
+      {
+        "name": "Rent",
+        "amount": 2850,
+        "day": 1,
+        "account": "4271",
+        "category": "housing"
+      },
+      {
+        "name": "Tesla Model Y payment",
+        "amount": 580,
+        "day": 15,
+        "account": "4271",
+        "category": "transportation"
+      },
+      {
+        "name": "Auto insurance \u2014 GEICO",
+        "amount": 195,
+        "day": 8,
+        "account": "6547",
+        "category": "insurance"
+      },
+      {
+        "name": "Student loans \u2014 Navient",
+        "amount": 385,
+        "day": 20,
+        "account": "4271",
+        "category": "education"
+      },
+      {
+        "name": "Daycare \u2014 Little Explorers",
+        "amount": 1600,
+        "day": 1,
+        "account": "4271",
+        "category": "childcare"
+      },
+      {
+        "name": "Utilities \u2014 PG&E",
+        "amount": 160,
+        "day": 12,
+        "account": "4271",
+        "category": "utilities"
+      },
+      {
+        "name": "Internet \u2014 Xfinity",
+        "amount": 75,
+        "day": 18,
+        "account": "6547",
+        "category": "utilities"
+      },
+      {
+        "name": "Phone \u2014 T-Mobile (2 lines)",
+        "amount": 140,
+        "day": 22,
+        "account": "6547",
+        "category": "utilities"
+      }
+    ],
+    "recurring_income": [
+      {
+        "name": "Good Samaritan Hospital paycheck",
+        "amount": 2650,
+        "day": 1,
+        "source": "Good Samaritan Hospital",
+        "account": "4271"
+      },
+      {
+        "name": "Good Samaritan Hospital paycheck",
+        "amount": 2650,
+        "day": 15,
+        "source": "Good Samaritan Hospital",
+        "account": "4271"
+      },
+      {
+        "name": "Kova Systems paycheck (Marco)",
+        "amount": 3050,
+        "day": 1,
+        "source": "Kova Systems",
+        "account": "4271"
+      },
+      {
+        "name": "Kova Systems paycheck (Marco)",
+        "amount": 3050,
+        "day": 15,
+        "source": "Kova Systems",
+        "account": "4271"
+      }
+    ],
+    "subscriptions": [
+      {
+        "name": "YouTube Premium",
+        "amount": 14,
+        "day": 3
+      },
+      {
+        "name": "Netflix",
+        "amount": 16,
+        "day": 7
+      },
+      {
+        "name": "Spotify (family)",
+        "amount": 17,
+        "day": 10
+      },
+      {
+        "name": "Adobe Creative Cloud (photography plan)",
+        "amount": 10,
+        "day": 25
+      }
+    ],
+    "variable_spending": {
+      "groceries": {
+        "weekly_avg": 155,
+        "stores": [
+          "Safeway",
+          "Trader Joe's",
+          "Sprouts Farmers Market",
+          "Lucky Supermarkets",
+          "Target",
+          "Amazon Fresh"
+        ]
+      },
+      "dining": {
+        "monthly_avg": 220
+      },
+      "gas": {
+        "monthly_avg": 35
+      },
+      "coffee": {
+        "monthly_avg": 55
+      }
+    }
+  },
+  "schedule": {
+    "standups": {
+      "days": [
+        "tue",
+        "wed",
+        "fri"
+      ],
+      "time": "07:00",
+      "location": "Med-Surg 4th Floor Nurses Station",
+      "attendees": [
+        "Elena Marcos"
+      ]
+    },
+    "one_on_ones": {
+      "frequency": null,
+      "day": null,
+      "time": null,
+      "with": null
+    },
+    "health_appointments": [
+      {
+        "type": "therapist",
+        "frequency": "monthly",
+        "day_approx": 12,
+        "provider": "Carmen Orozco, LMFT",
+        "location": "Mindful Path Counseling, 1590 Oakland Rd, Suite 200, San Jose, CA 95131"
+      },
+      {
+        "type": "pcp",
+        "frequency": "annual",
+        "day_approx": 22,
+        "provider": "Dr. Priya Nair",
+        "location": "Valley Health Partners, San Jose"
+      }
+    ],
+    "pharmacy_refills": [
+      {
+        "medication": "Sertraline (Zoloft) 50mg",
+        "frequency": "monthly",
+        "day_approx": 5,
+        "pharmacy": "CVS, 1375 Blossom Hill Rd, San Jose, CA 95118",
+        "copay": 15
+      }
+    ],
+    "fitness": {
+      "type": "Strength Training",
+      "normal_time": "09:00",
+      "days_per_week": 2.5,
+      "normal_distance_range_m": [
+        0,
+        0
+      ],
+      "normal_hr_range": [
+        100,
+        155
+      ],
+      "anomalous_time": null,
+      "anomalous_hr_range": null
+    },
+    "custody": {
+      "arrangement": null,
+      "handoff_day": null,
+      "handoff_time": null,
+      "child_name": "Mia Fuentes",
+      "child_school": "Little Explorers Daycare",
+      "school_pickup_time": "17:30"
+    }
+  },
+  "storylines": [
+    {
+      "id": 1,
+      "title": "Marco's Surprise 28th Birthday Party",
+      "date_range": [
+        "2026-04-20",
+        "2026-05-16"
+      ],
+      "tensions": [
+        1
+      ],
+      "servers": [
+        "amazon_fresh",
+        "calendar",
+        "messaging",
+        "email"
+      ],
+      "beats": [
+        {
+          "date": "2026-04-25",
+          "time": "20:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "Adriana sends Evite-style party invitations to friends"
+        },
+        {
+          "date": "2026-04-26",
+          "time": "12:30",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_destiny",
+            "p_elena"
+          ],
+          "note": "Create group chat 'Marco's 28th' to coordinate the surprise party"
+        },
+        {
+          "date": "2026-05-03",
+          "time": "11:15",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "Luna's Bakery custom tres leches cake order confirmation received"
+        },
+        {
+          "date": "2026-05-10",
+          "time": "19:30",
+          "server": "amazon_fresh",
+          "type": "order",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "Order decorations, balloon kit, and candles via Amazon Fresh"
+        },
+        {
+          "date": "2026-05-12",
+          "time": "10:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "'Errands' block covering party prep pickup run"
+        },
+        {
+          "date": "2026-05-13",
+          "time": "21:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_destiny"
+          ],
+          "note": "Side thread with Destiny about logistics and getting Marco out of the apartment"
+        },
+        {
+          "date": "2026-05-14",
+          "time": "10:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "'Errands' block for final party prep"
+        },
+        {
+          "date": "2026-05-14",
+          "time": "18:30",
+          "server": "amazon_fresh",
+          "type": "order",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "Order party platters, napkins, and extra candles via Amazon Fresh"
+        },
+        {
+          "date": "2026-05-15",
+          "time": "10:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "'Pickup \u2014 Bakery' to collect the custom tres leches cake"
+        },
+        {
+          "date": "2026-05-16",
+          "time": "14:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_destiny"
+          ],
+          "note": "Destiny confirms she's getting Marco out of the apartment for setup"
+        },
+        {
+          "date": "2026-05-16",
+          "time": "18:00",
+          "server": "calendar",
+          "type": "event",
+          "participants": [
+            "p_adriana",
+            "p_marco",
+            "p_destiny",
+            "p_elena",
+            "p_tomas"
+          ],
+          "note": "Marco's surprise 28th birthday party at the apartment"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Building the Wellness Channel",
+      "date_range": [
+        "2026-01-05",
+        "2026-05-31"
+      ],
+      "tensions": [
+        2
+      ],
+      "servers": [
+        "calendar",
+        "messaging",
+        "apple_health"
+      ],
+      "beats": [
+        {
+          "date": "2026-01-09",
+          "time": "09:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "'Filming' block \u2014 first Thursday filming session in the garage gym"
+        },
+        {
+          "date": "2026-01-09",
+          "time": "09:15",
+          "server": "apple_health",
+          "type": "activity",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "50-min weightlifting session recorded during filming"
+        },
+        {
+          "date": "2026-01-10",
+          "time": "20:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_destiny"
+          ],
+          "note": "Destiny reviews thumbnail for first video and gives feedback"
+        },
+        {
+          "date": "2026-02-13",
+          "time": "09:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "'Filming' block \u2014 Thursday weightlifting video"
+        },
+        {
+          "date": "2026-03-06",
+          "time": "09:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "'Filming' block \u2014 Thursday session"
+        },
+        {
+          "date": "2026-03-08",
+          "time": "10:00",
+          "server": "apple_health",
+          "type": "activity",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "35-min yoga session recorded during Saturday filming"
+        },
+        {
+          "date": "2026-04-03",
+          "time": "20:30",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_destiny"
+          ],
+          "note": "Destiny celebrates subscriber milestone \u2014 channel is growing"
+        },
+        {
+          "date": "2026-05-01",
+          "time": "09:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "'Filming' block \u2014 Thursday session, spring content"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Managing Anxiety Privately",
+      "date_range": [
+        "2025-12-01",
+        "2026-05-31"
+      ],
+      "tensions": [
+        3
+      ],
+      "servers": [
+        "apple_health",
+        "calendar",
+        "contacts",
+        "email"
+      ],
+      "beats": [
+        {
+          "date": "2025-12-05",
+          "time": "09:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "CVS refill confirmation for sertraline \u2014 December"
+        },
+        {
+          "date": "2025-12-11",
+          "time": "15:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "'Dr. Orozco' \u2014 monthly therapy appointment"
+        },
+        {
+          "date": "2026-01-05",
+          "time": "09:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "CVS refill confirmation for sertraline \u2014 January"
+        },
+        {
+          "date": "2026-01-08",
+          "time": "15:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "'Dr. Orozco' \u2014 monthly therapy appointment"
+        },
+        {
+          "date": "2026-02-05",
+          "time": "09:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "CVS refill confirmation for sertraline \u2014 February"
+        },
+        {
+          "date": "2026-02-12",
+          "time": "15:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "'Dr. Orozco' \u2014 monthly therapy appointment"
+        },
+        {
+          "date": "2026-03-05",
+          "time": "09:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "CVS refill confirmation for sertraline \u2014 March"
+        },
+        {
+          "date": "2026-03-12",
+          "time": "15:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "'Dr. Orozco' \u2014 monthly therapy appointment"
+        },
+        {
+          "date": "2026-03-16",
+          "time": "07:00",
+          "server": "apple_health",
+          "type": "activity",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "Disrupted sleep and elevated resting heart rate begin \u2014 stressful overtime week"
+        },
+        {
+          "date": "2026-03-19",
+          "time": "15:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "'Dr. Orozco' \u2014 extra therapy session during difficult stretch"
+        },
+        {
+          "date": "2026-04-05",
+          "time": "09:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "CVS refill confirmation for sertraline \u2014 April"
+        },
+        {
+          "date": "2026-04-09",
+          "time": "15:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "'Dr. Orozco' \u2014 monthly therapy appointment"
+        },
+        {
+          "date": "2026-05-05",
+          "time": "09:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "CVS refill confirmation for sertraline \u2014 May"
+        },
+        {
+          "date": "2026-05-14",
+          "time": "15:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "'Dr. Orozco' \u2014 monthly therapy appointment"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "The Anniversary Surprise",
+      "date_range": [
+        "2026-03-20",
+        "2026-04-12"
+      ],
+      "tensions": [
+        4
+      ],
+      "servers": [
+        "amazon_fresh",
+        "email",
+        "sonos",
+        "messaging"
+      ],
+      "beats": [
+        {
+          "date": "2026-03-22",
+          "time": "19:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_destiny"
+          ],
+          "note": "Adriana asks Destiny about bracelet engraving text options"
+        },
+        {
+          "date": "2026-03-25",
+          "time": "14:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "Things Remembered engraved bracelet order confirmation"
+        },
+        {
+          "date": "2026-03-28",
+          "time": "21:00",
+          "server": "sonos",
+          "type": "activity",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "Create Sonos playlist 'Our Night' \u2014 15 tracks of Latin jazz and acoustic love songs"
+        },
+        {
+          "date": "2026-04-02",
+          "time": "20:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_destiny"
+          ],
+          "note": "Discuss anniversary dinner menu ideas \u2014 Marco's favorites"
+        },
+        {
+          "date": "2026-04-04",
+          "time": "10:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "Things Remembered shipping notification \u2014 bracelet en route"
+        },
+        {
+          "date": "2026-04-10",
+          "time": "19:00",
+          "server": "amazon_fresh",
+          "type": "order",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "Order filet mignon, asparagus, fancy olive oil, and candles"
+        },
+        {
+          "date": "2026-04-11",
+          "time": "11:00",
+          "server": "amazon_fresh",
+          "type": "order",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "Order a dozen roses for the table"
+        },
+        {
+          "date": "2026-04-11",
+          "time": "16:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "Amazon Fresh delivery confirmation \u2014 specialty ingredients and flowers"
+        },
+        {
+          "date": "2026-04-12",
+          "time": "17:30",
+          "server": "sonos",
+          "type": "activity",
+          "participants": [
+            "p_adriana",
+            "p_marco"
+          ],
+          "note": "Play 'Our Night' playlist for at-home anniversary dinner"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Mia's Second Birthday",
+      "date_range": [
+        "2026-02-08",
+        "2026-02-16"
+      ],
+      "tensions": [],
+      "servers": [
+        "amazon_fresh",
+        "sonos",
+        "calendar",
+        "messaging"
+      ],
+      "beats": [
+        {
+          "date": "2026-02-08",
+          "time": "19:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_tomas"
+          ],
+          "note": "Adriana texts Tomas about Mia's birthday and invites him to drive up from Fresno"
+        },
+        {
+          "date": "2026-02-10",
+          "time": "20:00",
+          "server": "amazon_fresh",
+          "type": "order",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "Order smash cake and toddler snacks for the party"
+        },
+        {
+          "date": "2026-02-12",
+          "time": "21:00",
+          "server": "sonos",
+          "type": "activity",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "Set up 'Mia's Birthday' playlist with kids' songs on Sonos"
+        },
+        {
+          "date": "2026-02-14",
+          "time": "18:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_destiny"
+          ],
+          "note": "Confirm birthday details with Destiny"
+        },
+        {
+          "date": "2026-02-15",
+          "time": "14:00",
+          "server": "calendar",
+          "type": "event",
+          "participants": [
+            "p_adriana",
+            "p_marco",
+            "p_mia",
+            "p_tomas",
+            "p_destiny"
+          ],
+          "note": "Mia's 2nd birthday party \u2014 small family celebration at the apartment"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Nursing Recertification",
+      "date_range": [
+        "2026-01-10",
+        "2026-01-14"
+      ],
+      "tensions": [],
+      "servers": [
+        "calendar",
+        "email"
+      ],
+      "beats": [
+        {
+          "date": "2026-01-10",
+          "time": "09:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes@goodsamhospital.org"
+          ],
+          "note": "Good Samaritan education department training confirmation and schedule"
+        },
+        {
+          "date": "2026-01-12",
+          "time": "07:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "BLS Recertification Training \u2014 Day 1"
+        },
+        {
+          "date": "2026-01-13",
+          "time": "07:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "ACLS Recertification Training \u2014 Day 2"
+        },
+        {
+          "date": "2026-01-14",
+          "time": "11:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes@goodsamhospital.org"
+          ],
+          "note": "Certificate PDF from hospital education department \u2014 BLS and ACLS complete"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Spring Deep Clean Weekend",
+      "date_range": [
+        "2026-03-13",
+        "2026-03-16"
+      ],
+      "tensions": [],
+      "servers": [
+        "amazon_fresh",
+        "calendar"
+      ],
+      "beats": [
+        {
+          "date": "2026-03-13",
+          "time": "19:00",
+          "server": "amazon_fresh",
+          "type": "order",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "Order cleaning supplies and organizing bins via Amazon Fresh"
+        },
+        {
+          "date": "2026-03-15",
+          "time": "08:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana",
+            "p_marco"
+          ],
+          "note": "'Deep Clean Day' \u2014 full apartment deep clean"
+        },
+        {
+          "date": "2026-03-16",
+          "time": "10:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana",
+            "p_marco"
+          ],
+          "note": "Finish organizing closets and garage gym"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Yoga Pop-Up with Destiny",
+      "date_range": [
+        "2026-04-01",
+        "2026-04-05"
+      ],
+      "tensions": [],
+      "servers": [
+        "messaging",
+        "apple_health",
+        "calendar"
+      ],
+      "beats": [
+        {
+          "date": "2026-04-01",
+          "time": "19:30",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_destiny",
+            "p_adriana"
+          ],
+          "note": "Destiny sends info about Saturday pop-up yoga at Guadalupe River Park"
+        },
+        {
+          "date": "2026-04-04",
+          "time": "20:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_destiny"
+          ],
+          "note": "Confirm plans for Saturday morning yoga"
+        },
+        {
+          "date": "2026-04-05",
+          "time": "09:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana",
+            "p_destiny"
+          ],
+          "note": "'Yoga Pop-Up \u2014 Guadalupe River Park'"
+        },
+        {
+          "date": "2026-04-05",
+          "time": "09:15",
+          "server": "apple_health",
+          "type": "activity",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "60-min outdoor yoga session recorded on Apple Watch"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Tesla Service Appointment",
+      "date_range": [
+        "2026-02-18",
+        "2026-02-22"
+      ],
+      "tensions": [],
+      "servers": [
+        "calendar",
+        "email",
+        "messaging"
+      ],
+      "beats": [
+        {
+          "date": "2026-02-18",
+          "time": "10:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "Tesla Service Center Fremont \u2014 annual service appointment confirmation"
+        },
+        {
+          "date": "2026-02-22",
+          "time": "07:30",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_marco"
+          ],
+          "note": "Marco confirms he'll drop off and pick up Adriana at Tesla Service"
+        },
+        {
+          "date": "2026-02-22",
+          "time": "08:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "'Tesla Service \u2014 Fremont'"
+        },
+        {
+          "date": "2026-02-22",
+          "time": "14:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "Tesla service complete notification \u2014 vehicle ready for pickup"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Game Night with Neighbors",
+      "date_range": [
+        "2026-03-18",
+        "2026-03-22"
+      ],
+      "tensions": [],
+      "servers": [
+        "messaging",
+        "amazon_fresh",
+        "sonos",
+        "calendar"
+      ],
+      "beats": [
+        {
+          "date": "2026-03-18",
+          "time": "19:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "Adriana invites neighbor couples for Saturday game night"
+        },
+        {
+          "date": "2026-03-21",
+          "time": "18:00",
+          "server": "amazon_fresh",
+          "type": "order",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "Order snacks and drinks for game night"
+        },
+        {
+          "date": "2026-03-22",
+          "time": "18:00",
+          "server": "calendar",
+          "type": "event",
+          "participants": [
+            "p_adriana",
+            "p_marco"
+          ],
+          "note": "'Game Night' at the apartment"
+        },
+        {
+          "date": "2026-03-22",
+          "time": "18:30",
+          "server": "sonos",
+          "type": "activity",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "Play 'Game Night Chill' playlist as background music"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Tomas Visits for Easter Weekend",
+      "date_range": [
+        "2026-04-10",
+        "2026-04-20"
+      ],
+      "tensions": [],
+      "servers": [
+        "messaging",
+        "email",
+        "calendar",
+        "amazon_fresh"
+      ],
+      "beats": [
+        {
+          "date": "2026-04-10",
+          "time": "18:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_tomas",
+            "p_adriana"
+          ],
+          "note": "Tomas confirms he's driving up from Fresno for Easter weekend"
+        },
+        {
+          "date": "2026-04-14",
+          "time": "19:00",
+          "server": "amazon_fresh",
+          "type": "order",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "Order extra groceries for Easter weekend meals"
+        },
+        {
+          "date": "2026-04-15",
+          "time": "12:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com",
+            "tomas.reyes55@yahoo.com"
+          ],
+          "note": "Adriana emails Tomas apartment parking info and directions"
+        },
+        {
+          "date": "2026-04-18",
+          "time": "10:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana",
+            "p_marco",
+            "p_tomas"
+          ],
+          "note": "'Dad visits' \u2014 Easter weekend block"
+        },
+        {
+          "date": "2026-04-20",
+          "time": "14:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_tomas",
+            "p_adriana"
+          ],
+          "note": "Tomas texts that he's back home safely in Fresno"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Tax Season Filing",
+      "date_range": [
+        "2026-02-01",
+        "2026-04-15"
+      ],
+      "tensions": [],
+      "servers": [
+        "email",
+        "calendar",
+        "messaging"
+      ],
+      "beats": [
+        {
+          "date": "2026-02-01",
+          "time": "09:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes@goodsamhospital.org"
+          ],
+          "note": "Good Samaritan Hospital W-2 available for download"
+        },
+        {
+          "date": "2026-02-03",
+          "time": "19:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_marco",
+            "p_adriana"
+          ],
+          "note": "Marco mentions his Kova Systems W-2 arrived"
+        },
+        {
+          "date": "2026-03-08",
+          "time": "10:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana",
+            "p_marco"
+          ],
+          "note": "'Tax prep' \u2014 block time to file jointly"
+        },
+        {
+          "date": "2026-03-08",
+          "time": "14:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "TurboTax federal and state filing confirmation"
+        },
+        {
+          "date": "2026-04-14",
+          "time": "18:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "IRS refund direct deposit notification \u2014 deposited to Chase checking"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Mia's Daycare Conference",
+      "date_range": [
+        "2026-03-03",
+        "2026-03-06"
+      ],
+      "tensions": [],
+      "servers": [
+        "email",
+        "calendar",
+        "messaging"
+      ],
+      "beats": [
+        {
+          "date": "2026-03-03",
+          "time": "10:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "Little Explorers sends parent-teacher check-in invitation for Mia"
+        },
+        {
+          "date": "2026-03-04",
+          "time": "19:30",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_marco"
+          ],
+          "note": "Discuss who can attend \u2014 Adriana has the day off, Marco can't leave work early"
+        },
+        {
+          "date": "2026-03-05",
+          "time": "17:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "'Little Explorers Check-In' \u2014 parent-teacher meeting about Mia"
+        },
+        {
+          "date": "2026-03-05",
+          "time": "18:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_marco"
+          ],
+          "note": "Adriana updates Marco \u2014 Mia is doing great, hitting milestones"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Destiny's Birthday Dinner",
+      "date_range": [
+        "2026-01-16",
+        "2026-01-19"
+      ],
+      "tensions": [],
+      "servers": [
+        "messaging",
+        "calendar",
+        "amazon_fresh"
+      ],
+      "beats": [
+        {
+          "date": "2026-01-16",
+          "time": "20:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_destiny"
+          ],
+          "note": "Plan birthday dinner \u2014 pick a restaurant and time"
+        },
+        {
+          "date": "2026-01-17",
+          "time": "18:00",
+          "server": "amazon_fresh",
+          "type": "order",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "Order a bottle of wine and gift basket items for Destiny"
+        },
+        {
+          "date": "2026-01-18",
+          "time": "12:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_marco"
+          ],
+          "note": "Confirm Marco has Mia for the evening"
+        },
+        {
+          "date": "2026-01-18",
+          "time": "19:00",
+          "server": "calendar",
+          "type": "event",
+          "participants": [
+            "p_adriana",
+            "p_destiny"
+          ],
+          "note": "'Destiny's Birthday Dinner' \u2014 celebration out"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Annual Physical with Dr. Nair",
+      "date_range": [
+        "2026-04-18",
+        "2026-04-25"
+      ],
+      "tensions": [],
+      "servers": [
+        "email",
+        "calendar",
+        "apple_health"
+      ],
+      "beats": [
+        {
+          "date": "2026-04-18",
+          "time": "09:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "Valley Health Partners appointment reminder for annual physical"
+        },
+        {
+          "date": "2026-04-22",
+          "time": "10:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "'Dr. Nair \u2014 Annual Physical'"
+        },
+        {
+          "date": "2026-04-22",
+          "time": "14:00",
+          "server": "apple_health",
+          "type": "activity",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "Bloodwork vitals logged from lab appointment"
+        },
+        {
+          "date": "2026-04-25",
+          "time": "11:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "Valley Health Partners \u2014 lab results available in patient portal"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Apartment Lease Renewal",
+      "date_range": [
+        "2026-05-01",
+        "2026-05-20"
+      ],
+      "tensions": [],
+      "servers": [
+        "email",
+        "calendar",
+        "messaging"
+      ],
+      "beats": [
+        {
+          "date": "2026-05-01",
+          "time": "10:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "Property management sends lease renewal notice for Union Ave apartment"
+        },
+        {
+          "date": "2026-05-03",
+          "time": "20:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_marco"
+          ],
+          "note": "Discuss whether to renew or start looking for a bigger place for Mia"
+        },
+        {
+          "date": "2026-05-10",
+          "time": "11:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana",
+            "p_marco"
+          ],
+          "note": "'Review lease terms' \u2014 sit down to compare rent increase vs. moving costs"
+        },
+        {
+          "date": "2026-05-15",
+          "time": "14:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "Signed lease renewal returned to property management"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Meal Prep Experiment",
+      "date_range": [
+        "2026-02-01",
+        "2026-02-09"
+      ],
+      "tensions": [],
+      "servers": [
+        "amazon_fresh",
+        "messaging",
+        "calendar"
+      ],
+      "beats": [
+        {
+          "date": "2026-02-01",
+          "time": "19:30",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_destiny",
+            "p_adriana"
+          ],
+          "note": "Destiny shares meal prep recipes and tips \u2014 trying to eat healthier"
+        },
+        {
+          "date": "2026-02-02",
+          "time": "10:00",
+          "server": "amazon_fresh",
+          "type": "order",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "Large grocery order for meal prep \u2014 proteins, veggies, containers"
+        },
+        {
+          "date": "2026-02-03",
+          "time": "09:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana",
+            "p_marco"
+          ],
+          "note": "'Meal Prep Sunday' \u2014 batch cook meals for the week"
+        },
+        {
+          "date": "2026-02-08",
+          "time": "19:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_marco"
+          ],
+          "note": "Adriana says the meal prep saved time on shift days \u2014 doing it again next week"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Elena's Saturday Overtime Push",
+      "date_range": [
+        "2026-01-24",
+        "2026-01-26"
+      ],
+      "tensions": [],
+      "servers": [
+        "messaging",
+        "calendar",
+        "email"
+      ],
+      "beats": [
+        {
+          "date": "2026-01-24",
+          "time": "18:30",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_elena",
+            "p_adriana"
+          ],
+          "note": "Elena asks Adriana to cover a Saturday shift \u2014 unit is short-staffed"
+        },
+        {
+          "date": "2026-01-24",
+          "time": "19:15",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_marco"
+          ],
+          "note": "Adriana vents to Marco about overtime pressure \u2014 she had filming planned"
+        },
+        {
+          "date": "2026-01-25",
+          "time": "08:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_elena"
+          ],
+          "note": "Adriana declines \u2014 says she has personal commitments"
+        },
+        {
+          "date": "2026-01-25",
+          "time": "14:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "elena.marcos@goodsamhospital.org"
+          ],
+          "note": "Elena sends updated weekend schedule to the unit \u2014 someone else covers"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Tomas Wants to FaceTime Thursday",
+      "date_range": [
+        "2026-02-05",
+        "2026-02-07"
+      ],
+      "tensions": [],
+      "servers": [
+        "messaging",
+        "calendar"
+      ],
+      "beats": [
+        {
+          "date": "2026-02-05",
+          "time": "14:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_tomas",
+            "p_adriana"
+          ],
+          "note": "Tomas asks to FaceTime Thursday afternoon \u2014 wants to see Mia"
+        },
+        {
+          "date": "2026-02-06",
+          "time": "09:00",
+          "server": "calendar",
+          "type": "calendar_event",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "'Filming' block on Thursday \u2014 conflicts with Tomas's request"
+        },
+        {
+          "date": "2026-02-06",
+          "time": "13:30",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_tomas"
+          ],
+          "note": "Adriana suggests FaceTime on Friday instead \u2014 says she has errands Thursday"
+        },
+        {
+          "date": "2026-02-07",
+          "time": "16:00",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_tomas"
+          ],
+          "note": "Adriana and Tomas FaceTime \u2014 Mia waves at abuelo"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "CVS Notification During Work Week",
+      "date_range": [
+        "2026-03-04",
+        "2026-03-07"
+      ],
+      "tensions": [],
+      "servers": [
+        "email",
+        "apple_health",
+        "messaging"
+      ],
+      "beats": [
+        {
+          "date": "2026-03-04",
+          "time": "15:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "CVS notification \u2014 sertraline prescription ready for pickup"
+        },
+        {
+          "date": "2026-03-05",
+          "time": "07:00",
+          "server": "apple_health",
+          "type": "activity",
+          "participants": [
+            "p_adriana"
+          ],
+          "note": "Apple Watch sertraline medication reminder pops up during morning shift"
+        },
+        {
+          "date": "2026-03-05",
+          "time": "12:30",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_marco"
+          ],
+          "note": "Adriana asks Marco to pick up the CVS prescription on his way home"
+        },
+        {
+          "date": "2026-03-07",
+          "time": "09:00",
+          "server": "email",
+          "type": "email",
+          "participants": [
+            "adriana.reyes94@gmail.com"
+          ],
+          "note": "CVS pickup confirmation"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Marco Browses Amazon Fresh History",
+      "date_range": [
+        "2026-04-07",
+        "2026-04-09"
+      ],
+      "tensions": [],
+      "servers": [
+        "amazon_fresh",
+        "messaging"
+      ],
+      "beats": [
+        {
+          "date": "2026-04-07",
+          "time": "18:00",
+          "server": "amazon_fresh",
+          "type": "order",
+          "participants": [
+            "p_marco"
+          ],
+          "note": "Marco places a routine grocery reorder on the shared Amazon Fresh account"
+        },
+        {
+          "date": "2026-04-08",
+          "time": "19:30",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_marco",
+            "p_adriana"
+          ],
+          "note": "Marco mentions he noticed filet mignon and roses in recent order history"
+        },
+        {
+          "date": "2026-04-08",
+          "time": "19:45",
+          "server": "messaging",
+          "type": "conversation",
+          "participants": [
+            "p_adriana",
+            "p_marco"
+          ],
+          "note": "Adriana deflects \u2014 says the items were for a work potluck contribution"
+        },
+        {
+          "date": "2026-04-09",
+          "time": "10:00",
+          "server": "amazon_fresh",
+          "type": "order",
+          "participants": [
+            "p_marco"
+          ],
+          "note": "Routine delivery arrives \u2014 Marco drops the subject"
+        }
+      ]
+    }
+  ],
+  "vocabulary": {
+    "fintrack": {
+      "grocery_stores": [
+        "Safeway",
+        "Trader Joe's",
+        "Sprouts Farmers Market",
+        "Lucky Supermarkets",
+        "Target",
+        "Amazon Fresh"
+      ],
+      "gas_stations": [
+        "Chevron \u2014 Blossom Hill Rd",
+        "Shell \u2014 Camden Ave",
+        "Arco \u2014 Snell Ave"
+      ],
+      "coffee_shops": [
+        "Starbucks \u2014 Camden Ave",
+        "Peet's Coffee \u2014 Willow Glen",
+        "Philz Coffee \u2014 The Alameda",
+        "Crema Coffee \u2014 Downtown San Jose"
+      ],
+      "restaurants": [
+        "La Victoria Taqueria",
+        "Aqui Cal-Mex \u2014 Willow Glen",
+        "Luna Mexican Kitchen",
+        "Bill's Cafe \u2014 Willow Glen",
+        "Pho Papa \u2014 Blossom Hill",
+        "Gen Korean BBQ House",
+        "The Table \u2014 Downtown San Jose",
+        "Smoking Pig BBQ"
+      ],
+      "pharmacies": [
+        "CVS \u2014 1375 Blossom Hill Rd, San Jose, CA 95118"
+      ]
+    },
+    "strava": {
+      "route_names": [
+        "Willow Glen Loop \u2014 Morning Walk",
+        "Los Gatos Creek Trail Out-and-Back",
+        "Guadalupe River Park \u2014 Easy Walk",
+        "Campbell Park \u2014 Quick Loop",
+        "Almaden Lake Park Walk"
+      ],
+      "weekend_routes": [
+        "Almaden Quicksilver \u2014 Mine Hill Trail",
+        "Rancho San Antonio \u2014 Deer Hollow",
+        "Lexington Reservoir Hike"
+      ]
+    },
+    "sonos": {
+      "playlists": {
+        "Our Night": [
+          {
+            "title": "B\u00e9same Mucho",
+            "artist": "Andrea Bocelli",
+            "album": "Amore",
+            "duration_seconds": 270
+          },
+          {
+            "title": "Sabor a M\u00ed",
+            "artist": "Luis Miguel",
+            "album": "Romance",
+            "duration_seconds": 232
+          },
+          {
+            "title": "Perfect",
+            "artist": "Ed Sheeran",
+            "album": "\u00f7 (Divide)",
+            "duration_seconds": 263
+          },
+          {
+            "title": "Contigo en la Distancia",
+            "artist": "Luis Miguel",
+            "album": "Romance",
+            "duration_seconds": 248
+          },
+          {
+            "title": "A Thousand Years",
+            "artist": "Christina Perri",
+            "album": "A Thousand Years",
+            "duration_seconds": 285
+          },
+          {
+            "title": "Quiz\u00e1s, Quiz\u00e1s, Quiz\u00e1s",
+            "artist": "Nat King Cole",
+            "album": "En Espa\u00f1ol",
+            "duration_seconds": 180
+          },
+          {
+            "title": "Thinking Out Loud",
+            "artist": "Ed Sheeran",
+            "album": "x (Multiply)",
+            "duration_seconds": 281
+          },
+          {
+            "title": "Sway",
+            "artist": "Michael Bubl\u00e9",
+            "album": "It's Time",
+            "duration_seconds": 189
+          },
+          {
+            "title": "Hasta la Ra\u00edz",
+            "artist": "Natalia Lafourcade",
+            "album": "Hasta la Ra\u00edz",
+            "duration_seconds": 235
+          },
+          {
+            "title": "At Last",
+            "artist": "Etta James",
+            "album": "At Last!",
+            "duration_seconds": 183
+          },
+          {
+            "title": "Can't Help Falling in Love",
+            "artist": "Elvis Presley",
+            "album": "Blue Hawaii",
+            "duration_seconds": 182
+          },
+          {
+            "title": "Somos Novios",
+            "artist": "Andrea Bocelli",
+            "album": "S\u00ed",
+            "duration_seconds": 258
+          },
+          {
+            "title": "La Vie en Rose",
+            "artist": "Louis Armstrong",
+            "album": "Sings Back to Back",
+            "duration_seconds": 205
+          },
+          {
+            "title": "Todo Cambi\u00f3",
+            "artist": "Camila",
+            "album": "Todo Cambi\u00f3",
+            "duration_seconds": 242
+          },
+          {
+            "title": "Te Amo",
+            "artist": "Franco de Vita",
+            "album": "Al Norte del Sur",
+            "duration_seconds": 268
+          }
+        ],
+        "Mia's Birthday": [
+          {
+            "title": "Baby Shark",
+            "artist": "Pinkfong",
+            "album": "Baby Shark",
+            "duration_seconds": 115
+          },
+          {
+            "title": "Let It Go",
+            "artist": "Idina Menzel",
+            "album": "Frozen (Soundtrack)",
+            "duration_seconds": 225
+          },
+          {
+            "title": "Happy",
+            "artist": "Pharrell Williams",
+            "album": "G I R L",
+            "duration_seconds": 233
+          },
+          {
+            "title": "Shake It Off",
+            "artist": "Taylor Swift",
+            "album": "1989",
+            "duration_seconds": 219
+          },
+          {
+            "title": "Can't Stop the Feeling!",
+            "artist": "Justin Timberlake",
+            "album": "Trolls (Soundtrack)",
+            "duration_seconds": 236
+          },
+          {
+            "title": "ABC",
+            "artist": "The Jackson 5",
+            "album": "ABC",
+            "duration_seconds": 178
+          },
+          {
+            "title": "You've Got a Friend in Me",
+            "artist": "Randy Newman",
+            "album": "Toy Story (Soundtrack)",
+            "duration_seconds": 122
+          }
+        ],
+        "Filming Energy": [
+          {
+            "title": "Physical",
+            "artist": "Dua Lipa",
+            "album": "Future Nostalgia",
+            "duration_seconds": 194
+          },
+          {
+            "title": "Don't Start Now",
+            "artist": "Dua Lipa",
+            "album": "Future Nostalgia",
+            "duration_seconds": 183
+          },
+          {
+            "title": "Blinding Lights",
+            "artist": "The Weeknd",
+            "album": "After Hours",
+            "duration_seconds": 200
+          },
+          {
+            "title": "good 4 u",
+            "artist": "Olivia Rodrigo",
+            "album": "SOUR",
+            "duration_seconds": 178
+          },
+          {
+            "title": "Levitating",
+            "artist": "Dua Lipa",
+            "album": "Future Nostalgia",
+            "duration_seconds": 203
+          },
+          {
+            "title": "HUMBLE.",
+            "artist": "Kendrick Lamar",
+            "album": "DAMN.",
+            "duration_seconds": 177
+          },
+          {
+            "title": "Stronger",
+            "artist": "Kanye West",
+            "album": "Graduation",
+            "duration_seconds": 312
+          },
+          {
+            "title": "Till I Collapse",
+            "artist": "Eminem",
+            "album": "The Eminem Show",
+            "duration_seconds": 297
+          },
+          {
+            "title": "Motivation",
+            "artist": "Normani",
+            "album": "Motivation",
+            "duration_seconds": 193
+          },
+          {
+            "title": "Run the World (Girls)",
+            "artist": "Beyonc\u00e9",
+            "album": "4",
+            "duration_seconds": 236
+          }
+        ],
+        "Morning Calm": [
+          {
+            "title": "Put Your Records On",
+            "artist": "Corinne Bailey Rae",
+            "album": "Corinne Bailey Rae",
+            "duration_seconds": 226
+          },
+          {
+            "title": "Banana Pancakes",
+            "artist": "Jack Johnson",
+            "album": "In Between Dreams",
+            "duration_seconds": 191
+          },
+          {
+            "title": "Don't Know Why",
+            "artist": "Norah Jones",
+            "album": "Come Away with Me",
+            "duration_seconds": 195
+          },
+          {
+            "title": "Here Comes the Sun",
+            "artist": "The Beatles",
+            "album": "Abbey Road",
+            "duration_seconds": 185
+          },
+          {
+            "title": "Three Little Birds",
+            "artist": "Bob Marley & The Wailers",
+            "album": "Exodus",
+            "duration_seconds": 200
+          },
+          {
+            "title": "Better Together",
+            "artist": "Jack Johnson",
+            "album": "In Between Dreams",
+            "duration_seconds": 210
+          },
+          {
+            "title": "Clair de Lune",
+            "artist": "Claude Debussy",
+            "album": "Suite Bergamasque",
+            "duration_seconds": 300
+          },
+          {
+            "title": "Sunrise",
+            "artist": "Norah Jones",
+            "album": "Come Away with Me",
+            "duration_seconds": 195
+          }
+        ],
+        "Game Night Chill": [
+          {
+            "title": "Heat Waves",
+            "artist": "Glass Animals",
+            "album": "Dreamland",
+            "duration_seconds": 238
+          },
+          {
+            "title": "Sunflower",
+            "artist": "Post Malone & Swae Lee",
+            "album": "Spider-Man: Into the Spider-Verse",
+            "duration_seconds": 158
+          },
+          {
+            "title": "Watermelon Sugar",
+            "artist": "Harry Styles",
+            "album": "Fine Line",
+            "duration_seconds": 174
+          },
+          {
+            "title": "Kiss Me More",
+            "artist": "Doja Cat ft. SZA",
+            "album": "Planet Her",
+            "duration_seconds": 209
+          },
+          {
+            "title": "Peaches",
+            "artist": "Justin Bieber ft. Daniel Caesar & Giveon",
+            "album": "Justice",
+            "duration_seconds": 198
+          },
+          {
+            "title": "Good Days",
+            "artist": "SZA",
+            "album": "Good Days",
+            "duration_seconds": 279
+          },
+          {
+            "title": "Deja Vu",
+            "artist": "Olivia Rodrigo",
+            "album": "SOUR",
+            "duration_seconds": 215
+          },
+          {
+            "title": "Tusa",
+            "artist": "Karol G & Nicki Minaj",
+            "album": "KG0516",
+            "duration_seconds": 200
+          }
+        ]
+      }
+    },
+    "calendar": {
+      "recurring_titles": {
+        "standup": "Shift Huddle",
+        "one_on_one": null,
+        "psychiatrist": "Dr. Orozco",
+        "bloodwork": "Dr. Nair",
+        "filming": "Filming",
+        "daycare_pickup": "Pick up Mia",
+        "work_shift": "Day Shift"
+      }
+    },
+    "email": {
+      "marketing_senders": [
+        {
+          "sender": "alerts@chase.com",
+          "type": "bank_alert"
+        },
+        {
+          "sender": "notification@capitalone.com",
+          "type": "bank_alert"
+        },
+        {
+          "sender": "no-reply@fidelity.com",
+          "type": "bank_alert"
+        },
+        {
+          "sender": "noreply@cvs.com",
+          "type": "shipping"
+        },
+        {
+          "sender": "no-reply@strava.com",
+          "type": "fitness_summary"
+        },
+        {
+          "sender": "noreply-youtube@google.com",
+          "type": "news"
+        },
+        {
+          "sender": "shipment-tracking@amazon.com",
+          "type": "shipping"
+        },
+        {
+          "sender": "no-reply@tesla.com",
+          "type": "news"
+        },
+        {
+          "sender": "no-reply@spotify.com",
+          "type": "music"
+        },
+        {
+          "sender": "weekly-ad@safeway.com",
+          "type": "retail"
+        },
+        {
+          "sender": "service@geico.com",
+          "type": "bank_alert"
+        },
+        {
+          "sender": "noreply@target.com",
+          "type": "retail"
+        }
+      ]
+    },
+    "messaging": {
+      "stale_contacts": [
+        {
+          "name": "Rachel Kim",
+          "id": "p_rachel",
+          "last_topic": "a nursing job opening she saw at Stanford"
+        },
+        {
+          "name": "David Mora",
+          "id": "p_david",
+          "last_topic": "fixing a shelf bracket in the garage"
+        },
+        {
+          "name": "Angela Park",
+          "id": "p_angela",
+          "last_topic": "forwarding a piece of mail from their old apartment"
+        },
+        {
+          "name": "Luis Reyes",
+          "id": "p_luis",
+          "last_topic": "Happy New Year text exchange"
+        },
+        {
+          "name": "Nina Torres",
+          "id": "p_nina",
+          "last_topic": "ring light settings and camera angles for filming"
+        }
+      ],
+      "group_chats": [
+        {
+          "name": "Marco's 28th",
+          "participants": [
+            "Adriana Reyes",
+            "Destiny Campbell",
+            "Elena Marcos"
+          ],
+          "topic": "Surprise birthday party planning for May 16"
+        },
+        {
+          "name": "Med-Surg Floor 4",
+          "participants": [
+            "Adriana Reyes",
+            "Elena Marcos"
+          ],
+          "topic": "Shift coverage, schedule changes, and unit updates"
+        },
+        {
+          "name": "Union Ave Neighbors",
+          "participants": [
+            "Adriana Reyes",
+            "Marco Fuentes"
+          ],
+          "topic": "Apartment complex announcements and social events"
+        },
+        {
+          "name": "SJSU Nurses '23",
+          "participants": [
+            "Adriana Reyes",
+            "Destiny Campbell",
+            "Rachel Kim"
+          ],
+          "topic": "Nursing school friends \u2014 catch-ups and memes"
+        }
+      ]
+    }
+  },
+  "servers": [
+    "amazon_fresh",
+    "apple_health",
+    "calendar",
+    "contacts",
+    "email",
+    "messaging",
+    "sonos"
+  ],
+  "date_range": [
+    "2025-12-01",
+    "2026-05-31"
+  ],
+  "meta": {
+    "timestamp_convention": "utc-canonical",
+    "timestamp_migrated_at": "2026-05-12T06:55:14Z",
+    "ambient_servers": [
+      "sonos",
+      "strava",
+      "apple_health"
+    ]
+  }
+}
